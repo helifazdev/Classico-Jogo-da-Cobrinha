@@ -1,16 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Jogo da Cobrinha</title>
     <link rel="icon" href="./img/icone.png" type="image/x-icon">
     <link rel="stylesheet" href="./css/main.css">
     <script defer src="./js/script.js"></script>
 </head>
 <body>
-    <h1>Clássico Jogo da Cobrinha!</h1>
-    <canvas id="snake" width="512" height="512"></canvas>
+    <main class="console">
+        <div class="tela">
+            <canvas id="snake" width="512" height="512" aria-label="Tela do jogo da cobrinha"></canvas>
+        </div>
+
+        <h1>Clássico Jogo da Cobrinha!</h1>
+
+        <div class="dpad" role="group" aria-label="Direcional">
+            <button class="cima" data-dir="up" aria-label="Cima">▲</button>
+            <button class="esquerda" data-dir="left" aria-label="Esquerda">◀</button>
+            <span class="centro"></span>
+            <button class="direita" data-dir="right" aria-label="Direita">▶</button>
+            <button class="baixo" data-dir="down" aria-label="Baixo">▼</button>
+        </div>
+
+        <div class="botoes">
+            <button id="btn-pausa" class="redondo">
+                <span class="bolinha">❚❚</span>
+                <span class="rotulo">Pausar</span>
+            </button>
+            <button id="btn-jogar" class="redondo">
+                <span class="bolinha vermelha">▶</span>
+                <span class="rotulo">Jogar</span>
+            </button>
+        </div>
+    </main>
 </body>
 </html>
